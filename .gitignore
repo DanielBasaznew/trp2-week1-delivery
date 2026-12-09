@@ -1,0 +1,14 @@
+# Original challenge materials
+/materials/*
+!/materials/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.tmp/
+tmp/
+.temp/
+temp/
