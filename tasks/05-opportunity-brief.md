@@ -30,11 +30,11 @@ Residents with plumbing needs must find a time they can wait for and attend. A r
 Plumbing delivered 146 paid jobs and CAD 4,069.70 contribution before recorded ads. Using four weeks as a monthly proxy, low, base and high scenarios yield 4.90, 14.70 and 24.00 extra paid jobs and CAD 137, 410 and 669 in potential gross contribution uplift, respectively. They use unvalidated recovery and usable-capacity shares and historical downstream completion and pricing (`F02`, `F03`, `F08`, `P01`).
 
 ### Scope:
-Interview a small sample of quoted residents who stopped or proceeded, and compare reported reasons and deadlines with provider availability for those cases. Track paid outcomes where observable. Limit discovery to existing plumbing providers. Exclude production development, including a booking assistant, provider recruitment, commission changes and city expansion (`F07`, `S01`).
+Observe a small prospective sample of quoted plumbing requests, including residents who stop and those who proceed. Ask for reasons and deadlines without prompting about time. Record displayed slots and check actual provider availability and job fit at the decision point. Track paid outcomes where observable and record nonresponse and incomplete follow-up. Limit discovery to existing providers. Exclude production development, including a booking assistant, provider recruitment, commission changes and city expansion (`F07`, `S01`).
 
 ### What we do not know:
 1. **Timing matters often enough.** Ask for reasons before suggesting timing. If other reasons dominate, redirect discovery.
 2. **Spare slots fit requests.** Check actual windows, location and job requirements. If few match, lower the capacity cap and reconsider electrical acceptance (`P01`, `P02`).
 3. **Recovered cases complete like historical cases.** Follow comparable requests that eventually select a time through payment. If completion is lower, revise the estimate and ranking.
 
-**Word count** — 296 (includes the seven headings and excludes evidence citations).
+**Word count** — 319 (includes the seven headings and excludes evidence citations).
